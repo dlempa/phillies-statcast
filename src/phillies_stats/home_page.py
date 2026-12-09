@@ -24,8 +24,8 @@ def render_home(team_stats_page, batter_stats_page, pitcher_stats_page) -> None:
     last_updated = get_last_updated(conn)
     render_page_header(
         "Phillies Statcast 2026",
-        "A Phillies stats app for checking the team picture, digging into hitters, and exploring the pitching staff with public baseball data that updates automatically each day.",
-        eyebrow=f"{config.season} Season",
+        "The 2026 season is over. Explore the archived team, hitting, and pitching stats. Automatic data refreshes are off.",
+        eyebrow=f"{config.season} Season Archive",
         meta=f"Last updated {format_timestamp(last_updated)}" if last_updated else None,
         show_mark=True,
     )
@@ -85,7 +85,7 @@ def render_home(team_stats_page, batter_stats_page, pitcher_stats_page) -> None:
             render_section_heading("Data Pipeline")
             st.caption(
                 "The app pulls public MLB data, reshapes it into Phillies-focused tables, and stores the results in DuckDB. "
-                "A scheduled GitHub Actions job refreshes the database daily, so the Streamlit app can read from a ready-to-query local data store."
+                "This archive reads from the saved database. The nightly GitHub Actions refresh is off."
             )
 
     with tools_col:

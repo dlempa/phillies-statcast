@@ -2,11 +2,11 @@ name: Update Phillies Statcast Data
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "15 10 * * *"
+  # The 2026 season is archived; run manually only if data needs a correction.
 
 jobs:
   update-data:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write

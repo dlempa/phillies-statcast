@@ -17,7 +17,7 @@ from phillies_stats.team_page import render_team_stats_page
 
 
 st.set_page_config(
-    page_title="Phillies Statcast 2026",
+    page_title="Phillies Statcast 2026 | Season Archive",
     page_icon=":baseball:",
     layout="wide",
     initial_sidebar_state="expanded",

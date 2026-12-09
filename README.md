@@ -1,8 +1,10 @@
-# Phillies Statcast 2026
+# Phillies Statcast 2026 Season Archive
+
+The 2026 season is over. The dashboard remains available using its saved database, and scheduled refreshes are off.
 
 A simple Streamlit app that tracks the biggest Phillies home runs and other standout Statcast moments from the 2026 season using only free tools.
 
-Phase 1 focuses on hitter power stats and a live Top 10 of the longest Phillies home runs. The backend is intentionally broader than that so Phase 2 can add pitching pages later for strikeouts, fastest pitches, and velocity leaders without rebuilding the data model.
+Phase 1 focuses on hitter power stats and a Top 10 of the longest Phillies home runs. The backend is intentionally broader than that so Phase 2 can add pitching pages later for strikeouts, fastest pitches, and velocity leaders without rebuilding the data model.
 
 ## Project Purpose
 
@@ -79,7 +81,7 @@ Optional date overrides:
 python .\scripts\bootstrap_2026.py --season 2026 --start-date 2026-03-01 --end-date 2026-10-01
 ```
 
-## How To Run Daily Updates
+## How To Run A Manual Data Correction
 
 This re-pulls a small recent window so the script stays idempotent and can safely catch source corrections without creating duplicate rows.
 
